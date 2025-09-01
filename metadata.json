@@ -1,0 +1,7 @@
+{
+  "name": "AI App Builder",
+  "description": "An AI-powered application that provides a search engine, file Q&A, a voice assistant, and an AI chart generator. It features a modern, responsive chat-style UI and leverages the Gemini API for its core functionalities.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
